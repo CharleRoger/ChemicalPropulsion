@@ -1,3 +1,9 @@
+# 1.7.2
+- Updated to Ignition 1.3.0
+- Updated to Chemical Core 1.6.0
+- Updated to Part Patch Utils 1.1.0
+- Added proper support for Bluedog Design Bureau's balloon tanks, which now have reduced dry mass computed from the propellant mass on a different, slightly lower curve
+- Fixed tank volume computation in certain cases where some earlier patch had removed identifying `RESOURCE` nodes
 # 1.7.1.1
 - Fixed conversion of B9PartSwitch modules with subtypes with different tank volumes, which fixes compatibility with a number of mods:
   - Alcoholic Aeronautics
