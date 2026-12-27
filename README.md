@@ -189,12 +189,12 @@ Patches are organised into six stages as shown below. If you're looking to add a
 
 ## Dependencies
 
-- [ModuleManager (4.2.3)](https://github.com/sarbian/ModuleManager)
+- [ModuleManager (4.4.1)](https://github.com/sarbian/ModuleManager)
 - [B9PartSwitch (2.21.0.3)](https://github.com/KSPModStewards/B9PartSwitch)
 - [Community Resource Pack (112.0.1)](https://github.com/UmbraSpaceIndustries/CommunityResourcePack)
-- [Chemical Core (1.5.2)](https://github.com/CharleRoger/ChemicalCore)
-- [Ignition (1.2.3.1)](https://github.com/CharleRoger/Ignition)
-- [Part Patch Utils (1.0.2)](https://github.com/CharleRoger/PartPatchUtils)
+- [Chemical Core (1.6.0)](https://github.com/CharleRoger/ChemicalCore)
+- [Ignition (1.3.0)](https://github.com/CharleRoger/Ignition)
+- [Part Patch Utils (1.1.0)](https://github.com/CharleRoger/PartPatchUtils)
 - [Space Dust Next (3.3.0)](https://github.com/NerdyBoy709/SpaceDustNext) (only if using [Space Dust](https://github.com/post-kerbin-mining-corporation/SpaceDust))
 
 ## Compatibility
@@ -273,7 +273,6 @@ Some mods are explicitly patched to work with Chemical Propulsion, while others 
 ### Known incompatible
 
 - [Modular Kolonization System (112.0.1)](https://github.com/UmbraSpaceIndustries/MKS)
-- [Bluedog Design Bureau (1.14.0)](https://github.com/CobaltWolf/Bluedog-Design-Bureau)
 
 ## License
 
