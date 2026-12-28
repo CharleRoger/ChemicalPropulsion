@@ -1,5 +1,8 @@
 # Chemical Propulsion
 
+![header.png](http://raw.githubusercontent.com/CharleRoger/ChemicalPropulsion/refs/heads/main/header.png)
+![cover.png](https://raw.githubusercontent.com/CharleRoger/ChemicalPropulsion/refs/heads/main/cover.png)
+
 An overhaul to the stock propellant system, replacing generic LiquidFuel, Oxidizer, MonoPropellant and SolidFuel with a handful of real chemicals.
 
 ## Features
